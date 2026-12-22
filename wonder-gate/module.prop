@@ -1,0 +1,6 @@
+id=wonder_airdrop_gate
+name=AirDrop Wonder Gate
+version=1.0
+versionCode=1
+author=Guoguo
+description=Keep /proc/sys/net/wonder/wonder_enable=1 so Xiaomi Share AirDrop (AWDL) can start on Xiaomi 18. Checked every 60s.

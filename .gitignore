@@ -1,0 +1,21 @@
+# Build outputs
+*.apk
+*.zip
+build/
+.gradle/
+lsposed/**/build/
+lsposed/.gradle/
+
+# Local / signing / credentials
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+.idea/
+*.iml

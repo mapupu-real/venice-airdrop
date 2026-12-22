@@ -1,0 +1,3 @@
+<resources>
+    <string name="module_description">AirDrop receiving follows the visibility switch of Xiaomi Share (everyone, 10 minutes) instead of the receive page; the system share panel also lists nearby Apple devices through inline AirDrop discovery. No Wi-Fi coexistence hook.</string>
+</resources>
